@@ -1,0 +1,10 @@
+attack_cat,атак в тесте,доля пойманных (recall),пропущено
+Fuzzers,6062,0.8898,668
+Shellcode,378,0.9894,4
+Analysis,677,0.9897,7
+Exploits,11132,0.9948,58
+DoS,4089,0.9993,3
+Reconnaissance,3496,0.9994,2
+Generic,18871,0.9999,1
+Backdoor,583,1.0,0
+Worms,44,1.0,0
