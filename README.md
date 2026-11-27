@@ -63,7 +63,7 @@ requirements.txt     библиотеки
 
 | Роль | Участник | Ноутбук |
 | --- | --- | --- |
-| Team lead / Security analyst | Нурланкызы Жамиля | 00_start, выводы для SOC |
+| Team lead / Security analyst |  | 00_start, выводы для SOC |
 | Data engineer | ________ | 01_data |
 | ML engineer 1 | ________ | 02_classic |
 | ML engineer 2 | ________ | 03_neural |
